@@ -1,1 +1,0 @@
-When launching the easyLG_app within R you will be prompted to the Project Home page
