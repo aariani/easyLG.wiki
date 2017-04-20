@@ -1,3 +1,9 @@
+## Before starting
+
+Before starting please make sure you created a Project Folder with the variants file in VCF format and the coordinates file. **For windows users you will need to download the files on your XXX folder**
+
+## Start easyLG
+
 When launching the easyLG_app within R you will be prompted to the Project Home page
 
 ![](https://github.com/aariani/LGapp/blob/master/images/Screenshot%20from%202017-04-20%2011-38-52.png)
