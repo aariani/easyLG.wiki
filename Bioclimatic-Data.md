@@ -4,4 +4,14 @@ Please download the climatic data from the [WorldClim Database](http://www.world
 
 ## Download
 
+In this sub-panel you can select which of the 19 climatic variables you want to download, a file with coordinates and the directory where you downloaded the climatic variables.
+
+The Coordinated file should be a comma separated file (CSV) in with Genotype ID, Latitude and Longitude in decimal formate
+
+| Genotype | Latitude | Longitude |
+| -------- | -------- | --------- |
+| E2111 | 9.8666 | -84.1166 |
+
+
+
 ## PCA
