@@ -8,6 +8,8 @@ Please read the [code page](https://github.com/aariani/easyLG) for installing de
 
 This tutorial is divided based on the different panels of the easyLG_app
 
+[[Project home]]
+
 
 
 
