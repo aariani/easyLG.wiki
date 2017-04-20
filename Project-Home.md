@@ -1,3 +1,9 @@
 When launching the easyLG_app within R you will be prompted to the Project Home page
 
-![](https://github.com/aariani/LGapp/blob/master/images/Screenshot%20from%202017-04-20%2011-35-32.png)
+![](https://github.com/aariani/LGapp/blob/master/images/Screenshot%20from%202017-04-20%2011-38-52.png)
+
+In this page you will need to select the Project Folder and the variants file in VCF format.
+
+When selecting the VCF file the app will automatically convert them in a suitable format for downstream analysis. An output of the conversion statistic will be shown below the Choose VCF file folder. A new folder named 'Data_Conversion' with all the files will be create into the Project Folder.
+
+
