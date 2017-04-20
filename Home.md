@@ -2,7 +2,7 @@
 
 ## Before starting
 
-Please read the [code page](https://github.com/aariani/easyLG) for installing dependencies, download the climatic variables and an example dataset on your compute.
+Please read the [code page](https://github.com/aariani/easyLG) for installing dependencies, download the climatic variables and an example dataset on your computer.
 
 ## Tutorial
 
