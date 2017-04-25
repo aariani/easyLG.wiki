@@ -1,6 +1,6 @@
 In this panel you will be able to extract climatic data based on your coordinate file and process them the a Principal Component analysis
 
-Please download the climatic data from the [WorldClim Database](http://www.worldclim.org/) in your system. Please download the data with the highest resolution (i.e. 30 seconds) for better results. **For windows users you will need to download the files on your XXX folder**
+Please download the climatic data from the [WorldClim Database](http://www.worldclim.org/) in your system. Please download the data with the highest resolution (i.e. 30 seconds) for better results. **For Windows users you will need to download the files in a folder under the C:\User\YOURNAME\Documents\ folder**
 
 You can choose between two sub-panels named Download and PCA.
 
