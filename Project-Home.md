@@ -1,6 +1,6 @@
 ## Before starting
 
-Before starting please make sure you created a Project Folder with the variants file in VCF format and the coordinates file. **For windows users you will need to download the files on your XXX folder**
+Before starting please make sure you created a Project Folder with the variants file in VCF format and the coordinates file. **For windows users you will need to create the Project Folder under the C:\User\YOURNAME\Documents\ folder**
 
 ## Start easyLG
 
