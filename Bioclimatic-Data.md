@@ -10,9 +10,9 @@ For performing the PCA step you will need to first download the data in the Down
 
 ## Download
 
-In this sub-panel you can select which of the 19 climatic variables you want to download, a file with coordinates and the directory where you downloaded the climatic variables.
+In this sub-panel you can select which of the 19 climatic variables you want to download, a file with coordinates, and the directory where you already downloaded the climatic variables.
 
-The Coordinated file should be a comma separated file (CSV) in with Genotype ID, Latitude and Longitude in decimal format as shown in this table:
+The Coordinated file should be a comma separated file (CSV) with Genotype ID, Latitude and Longitude in decimal format as shown in this table:
 
 | Genotype | Latitude | Longitude |
 | -------- | -------- | --------- |
