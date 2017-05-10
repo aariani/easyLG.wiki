@@ -24,4 +24,4 @@ When selecting the VCF file the app will automatically convert them in a suitabl
 
 A new folder named 'Data_Conversion' with all the files will be create into the Project Folder.
 
-
+Continue to the [next step](https://github.com/aariani/easyLG/wiki/Bioclimatic-Data)
