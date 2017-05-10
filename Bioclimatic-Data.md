@@ -36,7 +36,9 @@ First you need to upload the climatic data file. After the upload your should se
 
 ![](https://github.com/aariani/LGapp/blob/master/images/Screenshot%20from%202017-05-10%2012-41-42.png)
 
-After the PCA analysis you can select the best number of components to download. When clicking on the Download PCA data button the tables containing the PCA coordinates and the loading of the variables will be downloaded into the Bioclimatic_Data folder.
+After the PCA analysis you can select the best number of components to download. When clicking on the Download PCA data button the tables containing the PCA coordinates and the loadings of the variables will be downloaded into the Bioclimatic_Data folder. Also the bi-plot image will be downloaded in the same folder.
+
+Continue to the [next step](https://github.com/aariani/easyLG/wiki/Population-Structure)
 
 
 
