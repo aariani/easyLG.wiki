@@ -12,7 +12,7 @@ This tutorial is divided based on the different panels of the easyLG_app
 
 [[Bioclimatic Data]]
 
-[[Populations Structure]]
+[[Population Structure]]
 
 [[Selection Scan]]
 
