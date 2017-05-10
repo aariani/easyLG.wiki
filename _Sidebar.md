@@ -3,7 +3,7 @@
 
 [[Bioclimatic Data]]
 
-[[Populations Structure]]
+[[Population Structure]]
 
 [[Selection Scan]]
 
