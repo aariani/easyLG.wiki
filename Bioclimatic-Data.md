@@ -29,3 +29,14 @@ After selecting the folder with the climatic data a table showing the values for
 When clicking on the Download Bioclimatic Variables button the table will be downloaded into the Bioclimatic_Data folder.
 
 ## PCA
+
+In this sub-panel you can perform a Principal Component Analysis (PCA) on the climatic variables you downloaded in the [previous step](#download). 
+
+First you need to upload the climatic data file. After the upload your should see a bi-plot of PCA coordinates and eigenvalues vectors in the upper panel, and information regarding the PCA analysis (especially the optimal number of principal components) in the lower panel.
+
+![](https://github.com/aariani/LGapp/blob/master/images/Screenshot%20from%202017-05-10%2012-41-42.png)
+
+After the PCA analysis you can select the best number of components to download. When clicking on the Download PCA data button the tables containing the PCA coordinates and the loading of the variables will be downloaded into the Bioclimatic_Data folder.
+
+
+
