@@ -2,15 +2,19 @@ In this panel you will be able to perform selection scans based on population st
 
 You can choose between two sub-panels named Population Differentiation and Association Analysis.
 
-IMAGE
+![](https://github.com/aariani/LGapp/blob/master/images/Screenshot%20from%202017-05-15%2015-55-00.png)
 
-The two steps are independent from each other.
+These two steps are independent from each other.
 
 
 ## Population Structure
 
 This panel is mostly automatic. You need to first perform the population clustering step before this analysis. Then you need just to select the number of K (i.e. populations) for the population differentiation analysis and press the Start button. If you change the number of populations you will need to click again the Start analysis button.
 
-IMAGE
+After launching the analysis in the main panel you will see a histogram distribution of P values in the upper part, with a manhattan plot in the lower part of the app
 
-After launching the analysis in the main panel you will see a histogram distribution of p P values in the upper part, with a manhattan plot in the lower part of the app
+![](https://github.com/aariani/LGapp/blob/master/images/Screenshot%20from%202017-05-15%2017-03-31.png)
+
+In the lower part of the lateral panel you can select the method of P values correction. Then by clicking on the Export Results button the P values of significance for each SNPs will be downloaded into the Population_differentiation folder.
+
+## Association analysis
