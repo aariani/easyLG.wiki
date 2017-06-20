@@ -18,3 +18,7 @@ After launching the analysis in the main panel you will see a histogram distribu
 In the lower part of the lateral panel you can select the method of P values correction. Then by clicking on the Export Results button the P values of significance for each SNPs will be downloaded into the Population_differentiation folder.
 
 ## Association analysis
+
+In this panel you will be able to create phenotypes files from the bioclimatic data or the PCA on them for using in an association analysis using LFMM.
+
+### Phenotypes file creation
