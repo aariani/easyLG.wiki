@@ -7,7 +7,7 @@ You can choose between two sub-panels named Population Differentiation and Assoc
 These two steps are independent from each other.
 
 
-## Population Structure
+## Population Differentiation
 
 This panel is mostly automatic. You need to first perform the population clustering step before this analysis. Then you need just to select the number of K (i.e. populations) for the population differentiation analysis and press the Start button. If you change the number of populations you will need to click again the Start analysis button.
 
@@ -19,6 +19,8 @@ In the lower part of the lateral panel you can select the method of P values cor
 
 ## Association analysis
 
-In this panel you will be able to create phenotypes files from the bioclimatic data or the PCA on them for using in an association analysis using LFMM.
+In this panel you will be able to create phenotypes files from the bioclimatic data, or the PCA on them, for using in an association analysis using LFMM.
 
 ### Phenotypes file creation
+
+
