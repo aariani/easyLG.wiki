@@ -8,6 +8,6 @@ By clicking the Start Population Clustering analysis you will launch the populat
 
 ![](https://github.com/aariani/LGapp/blob/master/images/Screenshot%20from%202017-05-10%2015-18-26.png)
 
-After the analysis is finished you can select the best number of k and click on the Download Results button. By clicking the button a new folder named Population_structure will be created. The Q matrix, tcross-entropy profile and population structure barplot and map interpolation will be downloaded into this folder.
+After the analysis is finished you can select the best number of k and click on the Download Results button. By clicking the button a new folder named Population_structure will be created. The Q matrix, cross-entropy profile and population structure barplot and map interpolation will be downloaded into this folder.
 
 Continue to the [next step](https://github.com/aariani/easyLG/wiki/Selection-Scan)
