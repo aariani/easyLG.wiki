@@ -29,7 +29,7 @@ In the first step you will need to select the phenotype file (bioclimatic of PCA
 After selecting the phenotype file a new folder named Association_analysis will be created with the env files (one file for each of the phenotype file columns. After performing this step you can proceed with the association analysis
 
 ### Association analysis
-In this step you will perform an association analysis for identifying SNPs significantly association with the bioclimatic or principal component. In the lateral panel you will have to select one of the variable file create in the [phenotypes file creation step](#phenotypes-file-creation). Before starting the analysis you will have also to select also the number of population K for the analysis (based on the [Population Structure step](https://github.com/aariani/easyLG/wiki/Population-Structure)), the number of repetitions for each association, and click on the missing data icon if your SNPs dataset contain missing data. 
+In this step you will perform an association analysis for identifying SNPs significantly association with bioclimatic variables or principal component. In the lateral panel you will have to select one of the variable file create in the [phenotypes file creation step](#phenotypes-file-creation). Before starting the analysis you will have also to select also the number of population K for the analysis (based on the [Population Structure step](https://github.com/aariani/easyLG/wiki/Population-Structure)), the number of repetitions for each association, and click on the missing data icon if your SNPs dataset contain missing data. 
 
 ![](https://github.com/aariani/LGapp/blob/master/images/Screenshot%20from%202017-07-20%2016-20-01.png)
 
@@ -38,6 +38,8 @@ By clicking the Run association analysis button you will launch the association 
 ![](https://github.com/aariani/LGapp/blob/master/images/Screenshot%20from%202017-05-15%2017-35-08.png)
 
 In the lower part of the lateral panel you can select the method of P values correction. Then by clicking on the Export Results button the P values of significance for each SNPs will be downloaded into the Association_analysis folder, along with the histogram of P values distribution and Manhattan plot.
+
+**You can perform this step multiple times for different bioclimatic variables/principal components.**
 
 Continue to the [next step](https://github.com/aariani/easyLG/wiki/Annotation)
 
