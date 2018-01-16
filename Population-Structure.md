@@ -4,7 +4,7 @@ First of all you will need to load the coordinates file, select the ploidy of yo
 
 ![](https://github.com/aariani/LGapp/blob/master/images/Screenshot%20from%202017-05-10%2015-12-31.png)
 
-By clicking the Start Population Clustering analysis button you will launch the population clustering. When finished a cross-entropy profile will appear in the main panel. The cross entropy profile will help you choose the best number of populations for you sample. Please refer to the [tess3r](https://github.com/BioShock38/TESS3_encho_sen) manual for suggestion on choosing the best number of populations.
+By clicking the Start Population Clustering analysis button you will launch the population clustering. When finished a cross-entropy profile will appear in the main panel. The cross entropy profile will help you choose the best number of populations for you sample. Please refer to the [tess3r](https://github.com/bcm-uga/TESS3_encho_sen) manual for suggestion on choosing the best number of populations.
 
 ![](https://github.com/aariani/LGapp/blob/master/images/Screenshot%20from%202017-05-10%2015-18-26.png)
 
